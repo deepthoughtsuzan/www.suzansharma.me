@@ -1,0 +1,458 @@
+# SERVICES PAGE CONTENT STRUCTURE
+
+## PAGE HERO SECTION
+
+### Main Headline
+AI-Powered Growth Systems for Global Tourism & Hospitality Brands
+
+### Subheading
+Hotels, Resorts, Cruise Lines, Airlines, Destination Brands & Restaurants — optimized for Google + ChatGPT + Grok + Perplexity visibility and direct revenue automation. 
+
+### Authority Line
+Powered by Advanced MBA in Tourism & Hospitality + AI-Driven Growth Engineering
+
+### CTA
+→ Request a Free Tourism Growth Audit
+
+---
+
+## WHO I SERVE SECTION
+
+### Section Title
+7 Tourism Sectors I Build Growth Systems For
+
+### Sectors List
+1. Hotels & Resorts
+2. Tour Operators & Destination Brands
+3. Cruise Lines & Sea Travel Companies
+4. Airlines & Airport Travel Services
+5. Restaurants & Tourism Dining Brands
+6.  Vacation Rentals & Homestays
+7. Luxury Experience & Event Tourism Brands
+
+### Tagline
+One AI-driven growth framework — customized for every tourism revenue sector. 
+
+---
+
+## CORE SERVICES SECTION
+
+### Section Title
+9 Core Tourism Growth Systems
+
+---
+
+### SERVICE 1: Tourism SEO + GEO (Google + AI Search Optimization)
+
+**Who it's for:**
+Hotels, Resorts, Cruise Lines, Airlines, Destination Brands, Restaurants
+
+**What it does:**
+Optimize your brand not only for Google — but also for AI search engines like ChatGPT, Grok, Gemini & Perplexity, where modern travelers now search first. 
+
+**Skills/Features:**
+- Tourism SEO
+- GEO (Generative Engine Optimization)
+- AI Search Visibility
+- Entity SEO & Semantic Authority
+- Hotel / Flight / Cruise Schema Markup
+- Review & Reputation SEO
+
+**Business Results:**
+- Visibility in AI answers (ChatGPT, Perplexity)
+- More trust than traditional SEO
+- Higher booking intent traffic
+
+---
+
+### SERVICE 2: Direct Booking & Sales Funnel Systems
+
+**Who it's for:**
+Hotels, Resorts, Cruise Lines, Airlines, Tour Operators, Restaurants
+
+**What it does:**
+Build end-to-end revenue funnels: Landing Page → WhatsApp/Chat → Booking → Payment → Follow-up Automation.
+
+**Skills/Features:**
+- Tourism Booking UX Design
+- Funnel Engineering
+- WhatsApp Conversion Flow
+- Abandoned Booking Recovery
+- Multi-Channel Lead Routing
+
+**Business Results:**
+- Direct sales (bypass OTAs)
+- Less commission dependency
+- Faster customer decisions
+
+---
+
+### SERVICE 3: AI Travel Content & Destination Media Engine
+
+**Who it's for:**
+Global Tourism Brands & Destination Authorities
+
+**What it does:**
+AI + human-edited content system for destinations, hotels, cruises, flights & restaurants — structured to dominate Google + AI search answers.
+
+**Skills/Features:**
+- AI Content Engineering
+- Zero-Detection Humanization
+- Destination Blogging
+- Travel Media Strategy
+- Multilingual Tourism Content
+
+**Business Results:**
+- Organic global tourist traffic
+- Brand authority positioning
+- Blog → Booking → Retention cycle
+
+---
+
+### SERVICE 4: AI Booking Assistant & WhatsApp Automation
+
+**Who it's for:**
+Hotels, Resorts, Cruise Lines, Airlines, Restaurants
+
+**What it does:**
+24/7 AI agents that handle room availability, cruise booking queries, flight inquiries, and restaurant reservations automatically.
+
+**Skills/Features:**
+- AI Chatbot Agents
+- WhatsApp Booking Automation
+- Hospitality CRM Integration
+- Pre-Arrival & Post-Stay Automation
+- Review & Loyalty Flows
+
+**Business Results:**
+- Zero missed inquiries
+- Less staff pressure
+- Faster booking close rate
+
+---
+
+### SERVICE 5: Social Media & Destination Promotion
+
+**Who it's for:**
+Resorts, Cruise Lines, Airlines, Restaurants, Destination Brands
+
+**What it does:**
+High-impact reels, shorts & destination storytelling that turns viewers into travelers.
+
+**Skills/Features:**
+- Tourism Brand Storytelling
+- Resort & Cruise Reels
+- Seasonal Campaign Strategy
+- Influencer Funnel Mapping
+- UGC (User-Generated Content) Growth Systems
+
+**Business Results:**
+- Demand creation
+- Destination branding
+- Viral tourism traffic
+
+---
+
+### SERVICE 6: Guest Retention & Loyalty Automation
+
+**Who it's for:**
+Hotels, Resorts, Cruise Lines, Airlines, Restaurants
+
+**What it does:**
+Pre-visit → On-visit → Post-visit → Repeat visit → Referral automation flows.
+
+**Skills/Features:**
+- Hospitality Email Automation
+- Guest Lifecycle Mapping
+- Review & Referral Funnels
+- Festival & Seasonal Campaigns
+- Loyalty Program Integration
+
+**Business Results:**
+- Repeat customers
+- Brand loyalty
+- Long-term revenue growth
+
+---
+
+### SERVICE 7: Tourism Website & Digital Experience
+
+**Who it's for:**
+All Tourism & Hospitality Brands
+
+**What it does:**
+High-speed, global-ready websites with booking flows, AI chat, blogs, GEO & automation built-in.
+
+**Skills/Features:**
+- Tourism UI/UX Design
+- Booking-Ready Architecture
+- Fast Global Hosting (Vercel/Firebase)
+- Multilingual Travel Websites
+- Map & Attraction Integration
+
+**Business Results:**
+- Professional online presence
+- Mobile-optimized experience
+- SEO/GEO ready from day one
+
+---
+
+### SERVICE 8: Tourism Ads (Meta + Google + AI Retargeting)
+
+**Who it's for:**
+Hotels, Cruise Lines, Airlines, Destination Brands
+
+**What it does:**
+Direct booking and ticket sales campaigns — not fake traffic ads.
+
+**Skills/Features:**
+- Hotel Ads Funnels
+- Cruise Ticket Campaigns
+- Airline Route Promotions
+- Retargeting Automation
+- Seasonal Demand Scaling
+
+**Business Results:**
+- Direct booking revenue
+- ROI-focused campaigns
+- Scalable paid traffic
+
+---
+
+### SERVICE 9: Tourism Data, CRO & Revenue Intelligence
+
+**Who it's for:**
+Scaling Tourism & Hospitality Brands
+
+**What it does:**
+Track where sales die, where travelers hesitate, and fix conversion leaks using AI insights.
+
+**Skills/Features:**
+- Tourism Conversion Tracking
+- Funnel Drop-off Analysis
+- Heatmap Behavior Tracking
+- AI Revenue Forecasting
+- A/B Testing & Optimization
+
+**Business Results:**
+- Higher conversion rates
+- Data-driven decisions
+- Revenue optimization
+
+---
+
+## PRICING PACKAGES SECTION
+
+### Section Title
+Simple, Transparent Pricing for Tourism Growth
+
+### Pricing Toggle
+[ Monthly Billing | Quarterly (Save 10%) ]
+
+---
+
+### PACKAGE 1: STARTER (One-time Setup)
+
+**Price:** $499 (One-time)
+
+**Best For:** Small Hotels, Homestays, New Travel Agencies
+
+**What's Included:**
+- 5 AI-Humanized SEO Blog Posts
+- 30-Day Social Media Content Calendar
+- Basic Website Setup (5 Pages)
+- Google My Business Optimization
+
+**Button CTA:** Get Started
+
+---
+
+### PACKAGE 2: GROWTH (Recommended)
+
+**Price:** $999/month
+
+**Best For:** Growing Resorts, Tour Operators, Mid-size Hotels
+
+**What's Included:**
+- 8 SEO Blog Posts/month
+- 60 Social Media Posts/month
+- Full Booking Engine Integration
+- Email Newsletter Setup (2 campaigns/mo)
+- Monthly Performance PDF Report
+- 1 Strategy Call/month
+- Priority Email Support
+
+**Button CTA:** Become a Partner
+
+**Badge:** Most Popular
+
+---
+
+### PACKAGE 3: PREMIUM (Enterprise)
+
+**Price:** $1,999/month
+
+**Best For:** Airlines, Cruise Lines, Hotel Chains, Luxury Resorts
+
+**What's Included:**
+- Unlimited AI Content + Expert Human Editing
+- Full Social Media & Ads Management (Google + Meta)
+- AI Chatbot for Bookings
+- Email Marketing (4 campaigns/mo)
+- Live Performance Dashboard
+- Weekly Strategy Calls
+- 24/7 WhatsApp Support
+
+**Button CTA:** Book Strategy Call
+
+---
+
+## FEATURE COMPARISON TABLE
+
+### Section Title
+Compare Growth Plans
+
+### Table Structure
+
+| Feature | Starter | Growth | Premium |
+|---------|---------|--------|---------|
+| **Content Strategy** |
+| AI Blog Posts (SEO Optimized) | 5 Posts | 8 Posts/mo | Unlimited |
+| Zero AI Detection | ✅ Yes | ✅ Yes | ✅ + Expert Edit |
+| Social Media Posts | 30 Days | 60 Posts/mo | Full Management |
+| Email Newsletters | ❌ | 2 Campaigns/mo | 4 Campaigns/mo |
+| **Web & Funnel** |
+| Website/Landing Page | Basic (5 Pages) | Full Website | Custom Web App |
+| Booking Engine Integration | ❌ | ✅ Yes | ✅ AI Chatbot |
+| Speed Optimization | ✅ Yes | ✅ Yes | ✅ CDN + Edge |
+| Hosting Cost | Free | Free | Free |
+| **Marketing & Growth** |
+| SEO Optimization | Basic Setup | Advanced Local | Global GEO-SEO |
+| Google My Business | ✅ Setup Only | ✅ Optimization | ✅ Reputation Mgmt |
+| Paid Ads Management | ❌ | ❌ | ✅ Google & Meta |
+| **Support & Reports** |
+| Performance Report | ❌ | ✅ PDF Report | ✅ Live Dashboard |
+| Strategy Calls | ❌ | 1 Call/mo | Weekly Calls |
+| Support Level | Email | Priority Email | 24/7 WhatsApp |
+
+---
+
+## INDUSTRY-SPECIFIC MODIFICATIONS
+
+### Section Title
+Service Names Tailored to Your Industry
+
+### Dropdown/Tab Selector
+[ Hotel | Cruise | Airline | Tour Operator | Restaurant ]
+
+### Dynamic Feature Names
+
+**When "Hotel" selected:**
+- "Room Booking Engine"
+- "Guest Check-in Automation"
+- "Hotel SEO & GEO"
+
+**When "Cruise" selected:**
+- "Cruise Booking & Itinerary System"
+- "Passenger Inquiry Automation"
+- "Cruise Route Marketing"
+
+**When "Airline" selected:**
+- "Flight Ticket Booking System"
+- "Route Promotion Campaigns"
+- "Airline SEO & GEO"
+
+**When "Tour Operator" selected:**
+- "Tour Package Booking Funnel"
+- "Group Travel Automation"
+- "Destination Marketing"
+
+**When "Restaurant" selected:**
+- "Table Reservation System"
+- "Menu Engineering & Optimization"
+- "Local Restaurant SEO"
+
+---
+
+## A LA CARTE SERVICES
+
+### Section Title
+Need Specific Solutions? 
+
+### Add-on Services Grid
+
+**AI Content Only**
+- $99/post (Zero AI Detection)
+
+**Website Revamp**
+- Starting at $799
+
+**Social Media Management**
+- $499/month
+
+**AI Chatbot Setup**
+- $299 (One-time)
+
+---
+
+## FAQ SECTION (Services Specific)
+
+### Section Title
+Frequently Asked Questions
+
+**Q: Do I need to pay for hosting?**
+A: No, website hosting on Firebase/Vercel is included free in all packages.
+
+**Q: Can I upgrade from Starter to Growth?**
+A: Yes, you can switch to the monthly Growth plan anytime to scale your bookings.
+
+**Q: Is the content AI or human-written?**
+A: We use advanced AI models (Llama 3, GPT-4) for research and drafting, followed by human editing to ensure zero AI detection and perfect brand voice.
+
+**Q: What if I need to pause my subscription?**
+A: Growth and Premium plans can be paused anytime.   No cancellation fees.
+
+**Q: Do you work with clients outside Bangladesh?**
+A: Yes, I work remotely with tourism brands worldwide.
+
+**Q: How long does it take to see results?**
+A: SEO/GEO: 2-3 months. Direct booking systems: Immediate impact.  Social media: 4-6 weeks for traction.
+
+---
+
+## FINAL CTA SECTION
+
+### Main Headline
+Not Sure Which Plan is Right for You?
+
+### Subheading
+Every tourism brand has unique challenges. Let's build a custom growth system tailored to your goals.
+
+### CTA Buttons
+- Request a Free Tourism Growth Audit
+- Book a Strategy Consultation
+
+---
+
+## TECHNICAL IMPLEMENTATION NOTES
+
+### Page Route
+`app/(main)/services/page. tsx`
+
+### Components Needed
+- PricingCard (reusable for 3 tiers)
+- ComparisonTable (responsive, mobile scroll)
+- IndustrySelector (dropdown with state management)
+- FAQAccordion (collapsible)
+- CTABlock (reusable)
+
+### Data Source
+Pull pricing data from `lib/constants. ts`
+
+### SEO Metadata
+```typescript
+export const metadata: Metadata = {
+  title: 'Tourism Growth Services | AI-Powered Marketing Systems',
+  description: 'SEO, GEO, AI automation, direct booking funnels, and revenue systems for hotels, cruises, airlines, and tourism brands worldwide.',
+  keywords: ['tourism marketing services', 'hotel SEO', 'cruise marketing', 'AI booking automation', 'destination marketing'],
+};

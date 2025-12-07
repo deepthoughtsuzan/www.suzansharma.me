@@ -1,0 +1,547 @@
+# **LAYOUT OVERVIEW & DESIGN SYSTEM** 
+
+# TECHNICAL LAYOUT OVERVIEW & DESIGN SYSTEM SPECIFICATION
+
+**Project:** Global Tourism Growth Engine (www.suzansharma.me)  
+**Design Philosophy:** Tech-Infused Luxury Hospitality  
+**Approach:** Dark Mode First, Premium Performance, Conversion-Optimized
+
+---
+
+## 1. DESIGN SYSTEM & VISUAL IDENTITY
+
+### Core Concept
+"Tech-Infused Luxury Hospitality" — Balance between Tourism (Sea/Sunset) and AI (Future/Glow).   
+**NOT** harsh Cyberpunk.  **YES** Premium Tech with warmth.
+
+### Theme Mode
+**Forced Dark Mode** (Premium feel, reduces eye strain, modern aesthetic)
+
+### Color Palette (Tailwind Config Tokens)
+
+**Background:**
+- Primary BG: `#020617` (Slate-950) — Deep Ocean Navy, not pitch black
+- Card BG: `rgba(255, 255, 255, 0.03)` — Glassmorphism surface
+- Border: `rgba(255, 255, 255, 0.05)` — Subtle glass borders
+
+**Primary Accent (AI/Trust/Ocean):**
+- Default: `#06b6d4` (Cyan-500) — Ocean Teal
+- Glow: `#22d3ee` (Cyan-400) — Bright highlights
+- Dim: `#0e7490` (Cyan-700) — Darker states
+- **Represents:** Sea, Intelligence, Trust
+
+**Secondary Accent (Hospitality/Action/Sunset):**
+- Default: `#f97316` (Orange-500) — Sunset Coral
+- Glow: `#fb923c` (Orange-400) — Warm highlights
+- **Represents:** Warmth, Sunset, Conversion
+
+**Text Colors:**
+- Headings: `#ffffff` (White) — Maximum contrast
+- Body: `#e2e8f0` (Slate-200) — High readability
+- Muted: `#94a3b8` (Slate-400) — Secondary text
+
+**Selection Color:**
+- Background: Teal (`#06b6d4`)
+- Text: White
+
+### Typography
+
+**Headings (Space Grotesk):**
+- Modern, geometric, tech-forward
+- Font weights: 600 (semibold), 700 (bold)
+- Use for: H1, H2, H3, section titles
+
+**Body (Inter):**
+- High readability, clean, professional
+- Font weights: 400 (normal), 500 (medium), 600 (semibold)
+- Use for: Paragraphs, UI text, navigation
+
+**Alternative Body (DM Sans):**
+- If Inter feels too common, use DM Sans
+- Similar readability, slightly more personality
+
+**Monospace (JetBrains Mono):**
+- For: Code snippets, technical specs, tool displays
+- Font weight: 400 (normal)
+
+### Glassmorphism Effect
+
+**CSS Properties:**
+```css
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+```
+
+**Usage:**
+- Navigation bars
+- Cards (services, projects, testimonials)
+- Modal overlays
+- Pricing tables
+
+---
+
+## 2. LAYOUT ARCHITECTURE (Next.js App Router)
+
+### A. Main Layout Group `(main)` — Corporate/Conversion Focus
+
+**Target Audience:** Clients, Hotels, Investors, HR Recruiters
+
+**Layout Characteristics:**
+- Clean, professional, ad-free
+- Focus on trust and conversion
+- High-performance (no ad scripts)
+
+**Navigation (Header):**
+- Position: Fixed top, glassmorphic
+- Links: Home | Services | Portfolio | Projects | Tools | Blog | Contact
+- Mobile: Hamburger menu (slide-in from right)
+- Scroll behavior: Slight blur increase on scroll
+
+**Footer (Mega Footer):**
+- 4-column grid (desktop), stacked (mobile)
+- Columns:
+  1. Brand + Tagline + Social icons
+  2. Quick Links (Services, About, FAQ)
+  3. Resources (Blog, Tools, Case Studies)
+  4. Legal (Privacy, Terms, Disclaimer)
+
+**Global Floating Elements:**
+1. **Audio Player (Bottom-Left)**
+   - Auto-plays contextual audio based on page
+   - Minimizable, draggable
+   - Play/Pause control
+
+2. **AI Chat Widget (Bottom-Right)**
+   - Floating bubble icon
+   - Expands to chat window on click
+   - Badge shows "Online" status
+
+3. **Scroll-to-Top Button (Bottom-Right)**
+   - Appears after 300px scroll
+   - Smooth scroll animation
+   - Icon: Arrow up with subtle glow
+
+---
+
+### B. Blog Layout Group `(blog)` — Content/Monetization Focus
+
+**Target Audience:** Organic traffic, researchers, learners
+
+**Layout Characteristics:**
+- Content-focused, readable
+- Ad-optimized (strategic placement)
+- Different header style
+
+**Navigation (Blog Header):**
+- Simplified design
+- Links: Blog Home | Categories (dropdown) | Search | Back to Main Site
+- Sticky on scroll
+- No glassmorphism (solid for ad contrast)
+
+**Content Layout:**
+- **Desktop:** 2-column grid
+  - Main content: 66% width (8 cols)
+  - Sticky sidebar: 34% width (4 cols)
+- **Mobile:** Single column, sidebar below content
+
+**Ad Placement Strategy:**
+
+**Top Leaderboard (728x90):**
+- Position: Below header, above content
+- Desktop only
+- Mobile alternative: 320x50 banner
+
+**Sidebar Ads (300x250):**
+- Position: Inside sticky sidebar
+- Multiple units with spacing
+- Desktop only
+
+**In-Content Ads:**
+- Position: After every 3rd paragraph
+- Responsive size
+- Native styling to match content
+
+**Bottom Leaderboard (728x90):**
+- Position: Before footer
+- Desktop only
+
+**CLS Prevention (Critical):**
+All ad containers MUST have fixed dimensions before ad loads:
+```html
+<div class="w-[728px] h-[90px] bg-slate-800/50">
+  <!-- Ad loads here but space is reserved -->
+</div>
+```
+
+---
+
+## 3. PAGE-SPECIFIC LAYOUT SPECIFICATIONS
+
+### 🏠 Homepage (Authority & Trust)
+
+**Hero Section:**
+- Height: `100vh` (full viewport)
+- Background: Animated gradient mesh (Deep Navy + Teal glow)
+- Content: Centered, max-width 1200px
+- Animation: Typewriter effect for roles ("Tourism Growth Engineer", "AI Strategist")
+- CTAs: Dual buttons
+  - Primary: Coral gradient with hover glow
+  - Secondary: Glass outline with hover fill
+
+**Sections Order:**
+1. Hero
+2. Global Sectors (7 sectors grid)
+3. Core Positioning (3 power statements)
+4. Stats (4 metrics)
+5. Core Systems (9 services preview)
+6. Process Timeline (5 steps)
+7. Featured Projects (3 case studies)
+8. Testimonials (carousel or grid)
+9. Tools Preview
+10. Blog Preview
+11. Identity & Research
+12. Trust Signals
+13. Final CTA
+
+**Visual Effects:**
+- Scroll-triggered fade-in animations
+- Parallax on hero background (subtle)
+- Hover lift effect on cards
+- Gradient text on headlines
+
+**Z-Index Strategy:**
+- Background animation: `z-0`
+- Main content: `z-10`
+- Floating elements: `z-50`
+- Modals: `z-100`
+
+---
+
+### 🛠️ Services Page (Clarity & Conversion)
+
+**Hero:**
+- Height: `60vh`
+- Background: Gradient mesh (less intense than homepage)
+
+**Pricing Section:**
+- Layout: 3-column grid (desktop), stacked (mobile)
+- Card design: Glassmorphism with subtle border glow
+- Hover effect: Scale 1.05 + border glow intensifies
+- Recommended badge: Floating label on Growth package
+
+**Comparison Table:**
+- Horizontal scroll on mobile
+- Sticky header row on desktop scroll
+- Checkmarks in primary color (Teal)
+- X marks muted (Slate-400)
+
+**Industry Selector:**
+- Dropdown or tab interface
+- Position: Above pricing cards
+- Updates feature names dynamically
+- Smooth transition animation
+
+---
+
+### 📂 Portfolio/Projects Page (Visual Impact)
+
+**Filter Bar:**
+- Sticky horizontal scroll
+- Tabs: All | Hotels | Cruise | Airlines | Tour | Restaurant | Destination
+- Active tab: Teal underline with glow
+- Smooth transition on category change
+
+**Grid Layout:**
+- **Option A:** Masonry (Pinterest-style) — More visual interest
+- **Option B:** Strict 3-column grid — Cleaner, more professional
+- **Recommendation:** Use strict grid for consistency
+
+**Project Cards:**
+- Image: Top (16:9 ratio)
+- Content: Title + Key stat + Tech stack tags
+- Hover: Lift effect + overlay with "View Case Study" button
+- Tech tags: Small pills with border, Teal for highlighted tech
+
+**Transition:**
+- Use Framer Motion `LayoutGroup` for smooth reordering
+- Fade in/out on filter change
+
+---
+
+### 📰 Blog Post Page (Readability & Ads)
+
+**Typography:**
+- Font size: `text-lg` (18px)
+- Line height: `leading-relaxed` (1.625)
+- Paragraph spacing: `space-y-6`
+- Max width: `max-w-3xl` for optimal reading
+
+**Progress Bar:**
+- Position: Fixed top (below header)
+- Height: 3px
+- Color: Teal gradient
+- Animates as user scrolls
+
+**Table of Contents (Desktop):**
+- Position: Sticky left sidebar
+- Auto-highlight current section
+- Smooth scroll on click
+
+**Content Layout:**
+- Main content: Centered, max-width 800px
+- Sidebar (desktop): Right side, 300px wide, sticky
+- Mobile: Full width, sidebar below
+
+**Ad Integration:**
+- Reserve fixed space to prevent CLS
+- Use loading skeleton before ad loads
+- Match ad container styling to page design
+
+---
+
+### 🧰 Tools Page (Interactivity)
+
+**Layout:** Dashboard-style grid
+
+**Tool Cards:**
+- Icon/Logo (top)
+- Tool name
+- Status badge (Live/Beta/Coming Soon)
+- Short description
+- CTA button ("Try Now" / "Learn More")
+
+**Status Indicators:**
+- Live: Green dot + "Live" text
+- Beta: Yellow dot + "Beta" text
+- Coming Soon: Gray dot + "Coming Soon" text
+
+**Interaction:**
+- Click opens modal with tool details OR
+- Redirects to dedicated tool sub-page
+
+**Grid:**
+- 3 columns (desktop)
+- 2 columns (tablet)
+- 1 column (mobile)
+
+---
+
+## 4. RESPONSIVE STRATEGY (Mobile First)
+
+### Breakpoints (Tailwind Standard)
+- `sm`: 640px (Mobile landscape)
+- `md`: 768px (Tablet portrait)
+- `lg`: 1024px (Tablet landscape / Small desktop)
+- `xl`: 1280px (Desktop)
+- `2xl`: 1536px (Large desktop)
+
+### Navigation Behavior
+- Mobile: Hamburger menu (slide-in from right with overlay)
+- Desktop: Full horizontal navbar
+
+### Grid Behavior
+- Mobile: `grid-cols-1` (single column)
+- Tablet: `grid-cols-2` (two columns)
+- Desktop: `grid-cols-3` (three columns)
+
+### Ad Behavior
+- Mobile: Hide 728x90 leaderboard, show 320x50 mobile banner
+- Tablet: Show 728x90 if width allows, else 300x250
+- Desktop: Show all ad sizes as designed
+
+### Font Sizes
+- Mobile: Slightly smaller (H1: 2.5rem)
+- Desktop: Full size (H1: 4rem)
+
+---
+
+## 5. SEO & METADATA
+
+### Every Page Must Include:
+
+**Next.js Metadata API:**
+```typescript
+export const metadata: Metadata = {
+  title: 'Page Title | Suzan Sharma',
+  description: 'Page description for SEO',
+  openGraph: { ... },
+  twitter: { ...  },
+};
+```
+
+**Schema Markup (JSON-LD):**
+- Home: Person + ProfessionalService
+- Services: Service
+- Blog: BlogPosting
+- Projects: CreativeWork
+
+**Open Graph Images:**
+- Size: 1200x630px
+- Dynamic generation using `@vercel/og`
+- Include: Page title + logo + visual element
+
+**Favicon:**
+- Multiple sizes (16x16, 32x32, 180x180)
+- SVG version for modern browsers
+- Branded with tourism color scheme
+
+---
+
+## 6.  PERFORMANCE CONSTRAINTS
+
+### Images
+- Use `next/image` for ALL images
+- Add `placeholder="blur"` for local images
+- Set `priority={true}` for hero/above-fold images
+- Formats: AVIF > WebP > JPEG
+
+### Fonts
+- Use `next/font` (automatic optimization)
+- No external font requests
+- Preload critical fonts
+
+### Scripts
+- Third-party scripts: `next/script` with `strategy="lazyOnload"`
+- Analytics: `strategy="afterInteractive"`
+- Ads: `strategy="lazyOnload"`
+
+### Code Splitting
+- Dynamic imports for heavy components
+- Lazy load below-fold content
+- Bundle size target: First Load JS < 80kB
+
+---
+
+## 7. COMPONENT HIERARCHY (Global Structure)
+
+```tsx
+<html lang="en" className={fontVariables}>
+  <body className="bg-slate-950 text-slate-200 antialiased selection:bg-teal-500 selection:text-white">
+    <Providers> {/* Theme, Context, etc. */}
+      
+      {/* Main Layout Group */}
+      <Header /> {/* Sticky, glassmorphic */}
+      
+      <main className="flex-grow relative z-10 min-h-screen">
+        {children} {/* Page content */}
+      </main>
+      
+      <Footer /> {/* Mega footer */}
+      
+      {/* Floating Elements */}
+      <FloatingElements>
+        <AudioPlayer /> {/* Bottom-left */}
+        <ChatWidget /> {/* Bottom-right */}
+        <ScrollToTop /> {/* Bottom-right, appears on scroll */}
+      </FloatingElements>
+      
+    </Providers>
+  </body>
+</html>
+```
+
+---
+
+## 8. TAILWIND CONFIG (Color Tokens)
+
+```typescript
+// tailwind.config.ts
+export default {
+  content: [
+    './app/**/*.{js,ts,jsx,tsx,mdx}',
+    './components/**/*.{js,ts,jsx,tsx}',
+    './content/**/*.{md,mdx}',
+  ],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        tourism: {
+          bg: '#020617', // Deep Ocean Navy
+          card: 'rgba(255, 255, 255, 0.03)', // Glassmorphism
+          border: 'rgba(255, 255, 255, 0.05)',
+          primary: {
+            DEFAULT: '#06b6d4', // Ocean Teal (Cyan-500)
+            glow: '#22d3ee',    // Bright Teal (Cyan-400)
+            dim: '#0e7490',     // Dark Teal (Cyan-700)
+          },
+          secondary: {
+            DEFAULT: '#f97316', // Sunset Coral (Orange-500)
+            glow: '#fb923c',    // Warm Coral (Orange-400)
+          },
+        },
+      },
+      backgroundImage: {
+        'hero-gradient': 'radial-gradient(circle at 50% 0%, rgba(6,182,212,0.15) 0%, rgba(2,6,23,0) 50%)',
+        'glass': 'linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 100%)',
+      },
+      fontFamily: {
+        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
+        display: ['var(--font-space-grotesk)', 'system-ui', 'sans-serif'],
+        mono: ['var(--font-jetbrains-mono)', 'monospace'],
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.6s ease-in-out',
+        'slide-up': 'slideUp 0. 6s ease-out',
+        'glow': 'glow 2s ease-in-out infinite',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        slideUp: {
+          '0%': { transform: 'translateY(20px)', opacity: '0' },
+          '100%': { transform: 'translateY(0)', opacity: '1' },
+        },
+        glow: {
+          '0%, 100%': { opacity: '1' },
+          '50%': { opacity: '0.5' },
+        },
+      },
+    },
+  },
+  plugins: [],
+};
+```
+
+---
+
+## 9.  ACCESSIBILITY REQUIREMENTS
+
+- **Keyboard Navigation:** All interactive elements accessible via Tab
+- **Focus Indicators:** Visible outline on focus (Teal color)
+- **ARIA Labels:** Proper labels for icons and buttons
+- **Color Contrast:** WCAG AA compliant (minimum 4.5:1 for body text)
+- **Alt Text:** All images must have descriptive alt text
+- **Screen Reader:** Semantic HTML (nav, main, section, article, aside)
+
+---
+
+## 10. BROWSER SUPPORT
+
+**Target Browsers:**
+- Chrome/Edge (last 2 versions)
+- Firefox (last 2 versions)
+- Safari (last 2 versions)
+- Mobile Safari (iOS 14+)
+- Chrome Mobile (Android 10+)
+
+**Fallbacks:**
+- Glassmorphism: Solid background for unsupported browsers
+- Backdrop blur: Border fallback
+- CSS Grid: Flexbox fallback (automatic in Tailwind)
+
+---
+
+**STATUS: ✅ READY FOR AGENT IMPLEMENTATION**
+
+**Note to Developer:**
+This is not just a design spec — it's a complete visual identity system.  Every pixel should reflect premium quality, technical excellence, and tourism industry authority. The design should feel like a luxury hotel website met a cutting-edge AI platform. 
+```
+
+---

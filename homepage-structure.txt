@@ -1,0 +1,307 @@
+# **HOMEPAGE STRUCTURE**
+
+```
+# HOMEPAGE CONTENT STRUCTURE
+
+## 1. HERO SECTION
+
+### Main Headline
+AI-Powered Growth Systems for Global Tourism & Hospitality Brands
+
+### Subheading
+Hotels, Resorts, Cruise Lines, Airlines, Destination Brands & Restaurants — optimized for Google, ChatGPT, Grok & AI Search Visibility with direct booking & revenue automation. 
+
+### Authority Line
+Built on Advanced MBA in Tourism & Hospitality + AI Growth Engineering
+
+### CTAs
+- Primary: Request a Free Tourism Growth Audit
+- Secondary: Explore Tourism Growth Systems
+
+---
+HOMEPAGE STRUCTURE
+## 2. GLOBAL SECTORS SECTION
+
+### Section Title
+Who I Build Growth Systems For
+
+### Sectors List
+- Hotels & Resorts
+- Cruise Lines & Sea Travel
+- Airlines & Airport Services
+- Tour Operators & Destination Authorities
+- Restaurants & Tourism Dining
+- Vacation Rentals & Homestays
+- Luxury Travel, Events & Experiences
+
+### Micro Authority Line
+One AI-driven growth framework — across all tourism revenue sectors. 
+
+---
+
+## 3.  CORE POSITIONING SECTION
+
+### Section Title
+Not Marketing. Tourism Revenue Engineering.
+
+### 3 Power Statements
+
+**Statement 1: SEO + GEO + AI Search Domination**
+I don't just rank you on Google — I place your brand inside AI answers travelers trust.
+
+**Statement 2: Booking & Sales Automation (Not Vanity Traffic)**
+Every system is designed for direct bookings, ticket sales & reservations.
+
+**Statement 3: Hospitality Business + Technology (MBA + AI)**
+Deep tourism economics, demand cycles, guest psychology & automation engineering combined.
+
+---
+
+## 4. CORE TOURISM GROWTH SYSTEMS
+
+### Section Title
+Core Tourism Growth Systems
+
+### Systems List
+1. Tourism SEO + GEO (AI Search Visibility)
+2. Direct Booking & Revenue Funnels
+3. AI Travel Content & Destination Media
+4. WhatsApp & AI Booking Assistant
+5. Social Media & Destination Promotion
+6. Guest Retention & Loyalty Automation
+7. Tourism Website & Digital Experience
+8. Tourism Ads (Meta + Google + AI Retargeting)
+9.  Tourism Data, CRO & Revenue Intelligence
+
+### CTA
+→ View All Tourism Services
+
+---
+
+## 5. STATS SECTION (Trust Metrics)
+
+### Section Title
+Growth Systems That Deliver Results
+
+### Stats
+- **150%+** Average Traffic Increase
+- **60%+** Direct Booking Growth
+- **24/7** AI Automation Uptime
+- **98+** PageSpeed Score
+
+---
+
+## 6. TOURISM AI & AUTOMATION TOOLS
+
+### Section Title
+Tourism AI & Automation Stack
+
+### Description
+Smart tools that replace manual operations with 24/7 booking, inquiry and revenue automation.
+
+### Preview Tools
+- AI Booking Agent
+- WhatsApp Reservation Bot
+- Destination Blog Auto-Publisher
+- Guest CRM & Review Automation
+- Seasonal Campaign Auto-Launcher
+- Tourism Analytics Dashboard
+
+### CTA
+→ Explore Tourism Automation Tools
+
+---
+
+## 7. FEATURED CASE STUDIES
+
+### Section Title
+Real Tourism Growth Case Studies
+
+### Featured Projects
+1. **Hotel Direct Booking Growth System**
+   - Sector: Beach Resort
+   - Result: Reduced OTA dependency, increased direct inquiries
+
+2. **Luxury Cruise Lead Automation**
+   - Sector: Cruise Line
+   - Result: Lead capture & itinerary demand generation
+
+3. **Destination Authority GEO Visibility Engine**
+   - Sector: Destination Brand
+   - Result: Organic travel intent traffic
+
+### Positioning Line
+Not templates. Real-world tourism revenue systems.
+
+### CTA
+→ View All Case Studies
+
+---
+
+## 8.  PROCESS TIMELINE
+
+### Section Title
+How Tourism Growth Systems Are Built
+
+### 5 Steps
+
+**Step 1: Discovery & Audit**
+Deep analysis of your current visibility, booking funnel, and competition
+
+**Step 2: Strategy Design**
+Custom growth roadmap based on tourism economics and demand cycles
+
+**Step 3: System Development**
+Build SEO/GEO foundation, booking funnels, AI automation, and content engines
+
+**Step 4: Launch & Optimization**
+Deploy systems, track performance, and optimize based on real data
+
+**Step 5: Scale & Automate**
+Expand reach, automate operations, maximize direct revenue
+
+---
+
+## 9.  TOURISM DIGITAL PORTFOLIO
+
+### Section Title
+Tourism Digital Systems Portfolio
+
+### Preview Areas
+- Hotel Website + Booking Funnel
+- Cruise Sales Microsites
+- Airline Promo Campaign Systems
+- Destination Blog Platforms
+- Restaurant Reservation Automation
+
+### CTA
+→ Explore Full Portfolio
+
+---
+
+## 10. TESTIMONIALS SECTION
+
+### Section Title
+What Tourism Brands Say
+
+### Testimonials Structure
+```
+{
+  name: "Client Name",
+  role: "General Manager",
+  company: "Luxury Beach Resort",
+  location: "Maldives",
+  text: "Increased our direct bookings by 60% in 3 months. The AI automation handles inquiries 24/7.",
+  rating: 5
+}
+```
+
+(Agent will create 3-4 testimonial cards using this structure)
+
+---
+
+## 11.  BLOG & GEO AUTHORITY HUB
+
+### Section Title
+Global Tourism Growth Lab
+
+### Subheading
+AI Search (GEO), booking psychology, cruise demand models, airline promotions and hospitality automation — research-driven growth insights.
+
+### Sample Topics
+- How Hotels Appear in ChatGPT Search
+- Cruise Booking Funnels That Convert
+- GEO vs SEO for Global Tourism Brands
+
+### CTA
+→ Read Tourism Growth Articles
+
+---
+
+## 12. IDENTITY & RESEARCH EDGE
+
+### Section Title
+Who's Behind These Tourism Systems?
+
+### Text
+I specialize exclusively in Tourism & Hospitality growth engineering, combining Advanced MBA-level tourism research, AI automation, GEO optimization, and direct revenue system design. 
+
+Every solution is built for real travelers, real demand and real bookings — not surface-level marketing metrics.
+
+---
+
+## 13. GLOBAL TRUST SIGNALS
+
+### Section Title
+Why Global Tourism Brands Trust These Systems
+
+### Trust Points
+- Tourism-Only Specialization
+- AI + GEO Search Visibility
+- Direct Booking & Revenue Focus
+- Hospitality Economics & Demand Modeling
+- Automation-Driven Operations
+- Worldwide Remote Service Capability
+
+---
+
+## 14. FINAL CONVERSION SECTION
+
+### Main Headline
+Ready to Scale Your Tourism Brand with AI-Powered Growth? 
+
+### Subheading
+From boutique hotels to global cruise lines and airlines — I build systems that turn visibility into revenue.
+
+### CTAs
+- Request a Free Tourism Growth Audit
+- Book a Strategy Consultation
+
+---
+
+## 15. MINI FOOTER AUTHORITY LINE
+
+Tourism • Hospitality • AI • GEO • Automation • Revenue Systems • Global Delivery
+
+---
+
+## TECHNICAL IMPLEMENTATION NOTES FOR DEVELOPER
+
+### Section Order (Top to Bottom)
+1. Hero Section
+2. Global Sectors
+3. Core Positioning
+4.  Core Systems (Services Preview)
+5. Stats Section
+6. AI & Automation Tools
+7. Featured Case Studies
+8. Process Timeline
+9. Portfolio Preview
+10. Testimonials
+11. Blog Preview
+12. Identity & Research
+13. Trust Signals
+14. Final Conversion CTA
+
+### Key Requirements
+- Hero image must have `priority={true}` for LCP optimization
+- All section components should be imported from `@/components/sections/`
+- Pull data from `lib/constants. ts` (no hardcoded text in components)
+- Mobile-first responsive design
+- Smooth scroll animations using Framer Motion
+- SEO metadata with Open Graph tags
+- Schema markup for Person and ProfessionalService
+
+### Performance Targets
+- First Load JS: < 80kB
+- LCP: < 2.5s
+- CLS: < 0.1
+- PageSpeed Score: 98+
+
+---
+
+**STATUS: ✅ READY FOR AGENT IMPLEMENTATION**
+```
+
+---
+

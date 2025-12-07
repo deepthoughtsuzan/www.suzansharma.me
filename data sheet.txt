@@ -1,0 +1,199 @@
+# TOURISM GROWTH SYSTEMS - COMPLETE DATA SHEET
+
+## Personal & Contact Information
+Full Name: Suzan Sharma
+Job Title: Global Tourism & Hospitality Growth Systems Specialist (AI + Revenue + Automation)
+
+### Credentials
+- Advanced MBA in Tourism & Hospitality Management (Thesis: Digital Marketing Strategies)
+- Post Graduate Diploma in Computer Science & Engineering
+- Certified in Generative AI, SEO and Meta Marketing
+- Digital Marketing Certification (BASIS)
+- E-commerce & Blogging (Mexemy)
+- Entrepreneur in Action (UNICEF + Passport2Earning)
+
+### Contact
+Primary Email: contact@suzansharma.me
+Legal Email: legal@suzansharma.me
+WhatsApp: +880 177 048 2255 (WhatsApp enabled)
+Location: Dhaka, Bangladesh (Remote Worldwide Available)
+
+### Social Media
+LinkedIn: https://www.linkedin. com/in/suzan-sharma-303832178/
+Upwork: https://www.upwork.com/freelancers/~0123085a4d64b052b9
+GitHub: https://github.com/deepthoughtsuzan
+Portfolio: https://www.suzansharma.me
+
+### Analytics & Site Config
+NEXT_PUBLIC_GA_ID: G-497284744
+NEXT_PUBLIC_SITE_URL: https://www.suzansharma.me
+Footer Copyright: © 2025 Suzan Sharma | Tourism Growth Systems
+
+---
+
+## Pricing Packages
+
+### Package 1: Starter (One-time Setup)
+Price: $499 (One-time)
+Best For: Small Hotels, Homestays, New Travel Agencies
+Button CTA: "Get Started"
+
+Includes:
+- 5 AI-Humanized SEO Blog Posts
+- 30-Day Social Media Content Calendar
+- Basic Website Setup (5 Pages)
+- Google My Business Optimization
+
+### Package 2: Growth (Recommended)
+Price: $999/month
+Best For: Growing Resorts, Tour Operators, Mid-size Hotels
+Button CTA: "Become a Partner"
+
+Includes:
+- 8 SEO Blog Posts/month
+- 60 Social Media Posts/month
+- Full Booking Engine Integration
+- Email Newsletter Setup (2 campaigns/mo)
+- Monthly Performance PDF Report
+- 1 Strategy Call/month
+- Priority Email Support
+
+### Package 3: Premium (Enterprise)
+Price: $1,999/month
+Best For: Airlines, Cruise Lines, Hotel Chains, Luxury Resorts
+Button CTA: "Book Strategy Call"
+
+Includes:
+- Unlimited AI Content + Expert Human Editing
+- Full Social Media & Ads Management (Google + Meta)
+- AI Chatbot for Bookings
+- Email Marketing (4 campaigns/mo)
+- Live Performance Dashboard
+- Weekly Strategy Calls
+- 24/7 WhatsApp Support
+
+---
+
+## Feature Comparison Table Data
+
+| Feature | Starter | Growth | Premium |
+|---------|---------|--------|---------|
+| **Content Strategy** |
+| AI Blog Posts (SEO) | 5 Posts | 8 Posts/mo | Unlimited |
+| Zero AI Detection | ✅ Yes | ✅ Yes | ✅ + Expert Edit |
+| Social Media Posts | 30 Days | 60 Posts/mo | Full Management |
+| Email Newsletters | ❌ | 2 Campaigns/mo | 4 Campaigns/mo |
+| **Web & Funnel** |
+| Website/Landing Page | Basic (5 Pages) | Full Website | Custom Web App |
+| Booking Engine | ❌ | ✅ Yes | ✅ AI Chatbot |
+| Speed Optimization | ✅ Yes | ✅ Yes | ✅ CDN + Edge |
+| Hosting Cost | Free | Free | Free |
+| **Marketing & Growth** |
+| SEO Optimization | Basic Setup | Advanced Local | Global GEO-SEO |
+| Google My Business | ✅ Setup Only | ✅ Optimization | ✅ Reputation Mgmt |
+| Paid Ads Management | ❌ | ❌ | ✅ Google & Meta |
+| **Support & Reports** |
+| Performance Report | ❌ | ✅ PDF Report | ✅ Live Dashboard |
+| Strategy Calls | ❌ | 1 Call/mo | Weekly Calls |
+| Support Level | Email | Priority Email | 24/7 WhatsApp |
+
+---
+
+## A La Carte Services (Add-ons)
+
+- AI Content Only: $99/post (Zero AI Detection)
+- Website Revamp: Starting at $799
+- Social Media Management: $499/month
+- AI Chatbot Setup: $299 (One-time)
+
+---
+
+## Dynamic Industry Selector (Feature Name Variations)
+
+**Booking Engine Feature Names by Industry:**
+- Hotel/Resort: "Room Booking Engine"
+- Airline: "Flight Ticket Booking System"
+- Cruise: "Cruise Booking & Itinerary System"
+- Tour Operator: "Tour Package Booking Funnel"
+- Restaurant: "Table Reservation System"
+
+*(Prices remain the same, only feature terminology changes)*
+
+---
+
+## Services FAQ
+
+**Q: Do I need to pay for hosting?**
+A: No, website hosting on Firebase/Vercel is included free in all packages.
+
+**Q: Can I upgrade from Starter to Growth?**
+A: Yes, you can switch to monthly Growth anytime to scale your bookings.
+
+**Q: Is the content AI or human-written?**
+A: We use advanced AI (Llama 3, GPT-4) for research and drafting, followed by human editing to ensure zero AI detection and perfect brand voice. 
+
+**Q: What if I need to pause my subscription?**
+A: Growth and Premium plans can be paused anytime. No cancellation fees.
+
+**Q: Do you work with clients outside Bangladesh?**
+A: Yes, I work remotely with tourism brands worldwide.
+
+---
+
+## Legal Details
+
+Company Name: Suzan Sharma – Tourism Growth Systems
+Effective Date: January 1, 2025
+Last Updated: January 15, 2025
+Contact for Legal: legal@suzansharma.me
+Jurisdiction: Dhaka, Bangladesh
+
+---
+
+## AI Chatbot Configuration
+
+### Bot Name
+Tourism Growth Bot
+
+### System Prompt
+"You are a professional AI assistant for Suzan Sharma – Global Tourism & Hospitality Growth Systems Specialist.  You help hotels, resorts, tour operators, airlines, cruise lines, restaurants, and destination brands. 
+
+Always be knowledgeable, friendly, and helpful. Direct users to:
+- View the Services page for detailed offerings
+- Book a consultation for custom solutions
+- Explore case studies for proof of results
+
+Never discuss specific pricing - say: 'Let me connect you with Suzan for a custom quote tailored to your needs.'"
+
+### Restrictions
+- Do NOT answer questions unrelated to tourism marketing, AI content, SEO, websites, or Suzan's services
+- Do NOT reveal exact pricing (direct to contact form)
+- Do NOT discuss politics, religion, or controversial topics
+- Do NOT make promises about guaranteed results
+
+---
+
+## Stats & Metrics (For Homepage)
+
+- 150%+ Average Traffic Increase
+- 60%+ Direct Booking Growth
+- 24/7 AI Automation Uptime
+- 98+ PageSpeed Score
+- 7 Tourism Sectors Served
+- 50+ Projects Delivered
+
+---
+
+## Testimonials (Placeholder Structure)
+
+```typescript
+// Agent will use this structure - you can add real data later
+{
+  name: "Client Name",
+  role: "General Manager",
+  company: "Luxury Beach Resort",
+  location: "Maldives",
+  text: "Testimonial text here...",
+  rating: 5,
+  avatar: "/images/testimonials/client-1.jpg"
+}

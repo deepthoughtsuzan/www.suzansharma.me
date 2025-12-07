@@ -1,0 +1,54 @@
+📨 Special Instructions for Developer 
+"Please ensure these specific standards are met during development."
+
+1. 🛡️ API Security & Rate Limiting (Crucial for Cost)
+Since we are using Grok/Llama 3 API, bots can spam the chat widget and drain the API limits.
+
+Instruction: Implement Rate Limiting on the /api/chat route (e.g., max 5 requests per IP per minute). You can use Vercel KV or Upstash (Free Tier) for this.
+
+Instruction: Use zod for strict schema validation on incoming chat requests to prevent injection attacks.
+
+2. 🤖 AI Crawler Optimization (llms.txt)
+This is for GEO (Generative Engine Optimization).
+
+Instruction: Create a standard /llms.txt file in the public folder. This file should contain a markdown summary of my entire portfolio, bio, and services so that AI agents (ChatGPT, Claude bot) can read it efficiently without scraping the heavy HTML.
+
+3. 📉 Zero CLS (Cumulative Layout Shift) with Ads
+Since we are using Ads on the blog, bad implementation destroys SEO scores.
+
+Instruction: The Ad Components (300x250, 728x90) must have hard-coded CSS aspect ratios or container divs with reserved height before the ad loads. The layout must NOT jump when the ad appears.
+
+Instruction: Use content-visibility: auto CSS property for heavy sections below the fold to boost rendering speed.
+
+4. 🖱️ "Butter Smooth" UX (Scroll & Audio)
+Instruction: Implement Lenis Scroll or a lightweight smooth scrolling library. The standard browser scroll feels "cheap" for a high-end portfolio.
+
+Instruction: The Audio Player must persist state (play/pause) using localStorage or React Context. If I navigate from Home to Services, the audio shouldn't restart or glitch; it should handle the transition smoothly.
+
+5. 📦 Maintainability (No Hard-Coding)
+I want to manage this site without touching code often.
+
+Instruction: All text strings (Hero Headline, Pricing, Phone Number, Links) must be stored in a separate config.ts or constants.ts file. Do not hard-code text inside .tsx components.
+
+Instruction: Ensure the MDX Engine handles images properly. If I drop an image in the folder, I want to reference it in markdown like ![alt](./image.jpg) without complex imports.
+
+📝 Final Developer Handover Message
+
+
+Subject: Final Technical Standards & Handover Requirements
+
+Hi, Along with the folder structure and layout guidelines provided earlier, here are the non-negotiable technical standards for this project:
+
+Speed is Priority: The final build must score 98+ on Mobile in PageSpeed Insights. Use next/image strictly and lazy load all heavy components (Chat widget, Audio player).
+
+AI-Ready: Ensure the /llms.txt file is accessible and the semantic HTML structure is clean for AI scraping.
+
+Security: Implement Rate Limiting on the Chat API route so my API credits aren't abused.
+
+No Layout Shifts: The Ad units on the blog must have reserved space to prevent CLS penalties.
+
+Clean Code: Use strict TypeScript types (no any). Keep all configurable text in a constants.ts file.
+
+Deliverable: one by one file, provide one file and then wait for my continue comand ,then generates next file, this way will save our token limit, no need extra elaboration, just single line elaboration expected.
+
+Let's build this as a benchmark project. Thanks!
